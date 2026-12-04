@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/TanviiBeri/leetcode/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/TanviiBeri/leetcode/tree/master/0014-longest-common-prefix) |
 | [0051-n-queens](https://github.com/TanviiBeri/leetcode/tree/master/0051-n-queens) |
 | [0118-pascals-triangle](https://github.com/TanviiBeri/leetcode/tree/master/0118-pascals-triangle) |
@@ -65,4 +66,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/TanviiBeri/leetcode/tree/master/0014-longest-common-prefix) |
+## Two Pointers
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/TanviiBeri/leetcode/tree/master/0011-container-with-most-water) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/TanviiBeri/leetcode/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
