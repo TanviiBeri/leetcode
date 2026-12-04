@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/TanviiBeri/leetcode/tree/master/0014-longest-common-prefix) |
 | [0051-n-queens](https://github.com/TanviiBeri/leetcode/tree/master/0051-n-queens) |
 | [0118-pascals-triangle](https://github.com/TanviiBeri/leetcode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/TanviiBeri/leetcode/tree/master/0119-pascals-triangle-ii) |
@@ -56,4 +57,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0024-swap-nodes-in-pairs](https://github.com/TanviiBeri/leetcode/tree/master/0024-swap-nodes-in-pairs) |
+## String
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/TanviiBeri/leetcode/tree/master/0014-longest-common-prefix) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/TanviiBeri/leetcode/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
