@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/TanviiBeri/leetcode/tree/master/0051-n-queens) |
 | [0118-pascals-triangle](https://github.com/TanviiBeri/leetcode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/TanviiBeri/leetcode/tree/master/0119-pascals-triangle-ii) |
+| [0283-move-zeroes](https://github.com/TanviiBeri/leetcode/tree/master/0283-move-zeroes) |
 | [0525-contiguous-array](https://github.com/TanviiBeri/leetcode/tree/master/0525-contiguous-array) |
 ## Dynamic Programming
 |  |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/TanviiBeri/leetcode/tree/master/0011-container-with-most-water) |
+| [0283-move-zeroes](https://github.com/TanviiBeri/leetcode/tree/master/0283-move-zeroes) |
 ## Greedy
 |  |
 | ------- |
