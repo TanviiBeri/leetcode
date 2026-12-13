@@ -34,11 +34,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0226-invert-binary-tree](https://github.com/TanviiBeri/leetcode/tree/master/0226-invert-binary-tree) |
 | [0886-possible-bipartition](https://github.com/TanviiBeri/leetcode/tree/master/0886-possible-bipartition) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/TanviiBeri/leetcode/tree/master/0102-binary-tree-level-order-traversal) |
+| [0226-invert-binary-tree](https://github.com/TanviiBeri/leetcode/tree/master/0226-invert-binary-tree) |
 | [0886-possible-bipartition](https://github.com/TanviiBeri/leetcode/tree/master/0886-possible-bipartition) |
 ## Union-Find
 |  |
@@ -97,10 +99,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/TanviiBeri/leetcode/tree/master/0102-binary-tree-level-order-traversal) |
+| [0226-invert-binary-tree](https://github.com/TanviiBeri/leetcode/tree/master/0226-invert-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/TanviiBeri/leetcode/tree/master/0102-binary-tree-level-order-traversal) |
+| [0226-invert-binary-tree](https://github.com/TanviiBeri/leetcode/tree/master/0226-invert-binary-tree) |
 ## Stack
 |  |
 | ------- |
