@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/TanviiBeri/leetcode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/TanviiBeri/leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0136-single-number](https://github.com/TanviiBeri/leetcode/tree/master/0136-single-number) |
+| [0179-largest-number](https://github.com/TanviiBeri/leetcode/tree/master/0179-largest-number) |
 | [0283-move-zeroes](https://github.com/TanviiBeri/leetcode/tree/master/0283-move-zeroes) |
 | [0525-contiguous-array](https://github.com/TanviiBeri/leetcode/tree/master/0525-contiguous-array) |
 ## Dynamic Programming
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/TanviiBeri/leetcode/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/TanviiBeri/leetcode/tree/master/0020-valid-parentheses) |
+| [0179-largest-number](https://github.com/TanviiBeri/leetcode/tree/master/0179-largest-number) |
 ## Trie
 |  |
 | ------- |
@@ -80,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/TanviiBeri/leetcode/tree/master/0011-container-with-most-water) |
+| [0179-largest-number](https://github.com/TanviiBeri/leetcode/tree/master/0179-largest-number) |
 ## Hash Table
 |  |
 | ------- |
@@ -108,4 +111,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/TanviiBeri/leetcode/tree/master/0136-single-number) |
+## Sorting
+|  |
+| ------- |
+| [0179-largest-number](https://github.com/TanviiBeri/leetcode/tree/master/0179-largest-number) |
 <!---LeetCode Topics End-->
